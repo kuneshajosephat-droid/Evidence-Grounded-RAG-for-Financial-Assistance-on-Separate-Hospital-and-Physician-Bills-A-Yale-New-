@@ -34,7 +34,7 @@ The largest retrieval gains occurred on provider-required and cross-source quest
 
 Phi-3 Mini had the highest descriptive correctness, grounding, and completeness scores, while Llama 3.2 had the highest correct-abstention rate. After Holm correction, the pairwise model comparisons did not establish overall statistical superiority of one generator.
 
-Repository Contents
+# Repository Contents
 src/          Core RAG, retrieval, evaluation, statistical-analysis,
               figure-generation, and supplementary-material scripts.
 
@@ -54,7 +54,7 @@ USER_MANUAL.md
               reproduction instructions.
 
 
-              Quick Start
+# Quick Start
 1. Create a Python environment
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
