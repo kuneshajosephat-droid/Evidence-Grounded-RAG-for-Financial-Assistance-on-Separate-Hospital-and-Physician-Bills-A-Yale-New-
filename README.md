@@ -1,4 +1,3 @@
-
 Project title
 What the project does
 Main research question
