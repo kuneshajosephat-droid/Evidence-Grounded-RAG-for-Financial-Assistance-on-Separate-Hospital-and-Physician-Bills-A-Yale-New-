@@ -1,0 +1,4 @@
+﻿model_label,provider_questions,provider_accuracy,covered_accuracy,not_covered_accuracy,unverified_accuracy
+Llama 3.2 3B,23,0.5217391304347826,0.2857142857142857,0.25,1.0
+Qwen2.5 3B,23,0.43478260869565216,0.14285714285714285,0.125,1.0
+Phi-3 Mini 3.8B,23,0.5217391304347826,0.5714285714285714,0.0,1.0

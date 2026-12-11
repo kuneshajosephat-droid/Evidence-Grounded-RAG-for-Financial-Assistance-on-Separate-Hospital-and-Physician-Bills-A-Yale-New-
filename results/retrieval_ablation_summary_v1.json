@@ -1,0 +1,193 @@
+{
+  "benchmark_questions": 60,
+  "generic_methods": [
+    "dense",
+    "bm25",
+    "hybrid_rrf"
+  ],
+  "depths": [
+    1,
+    3,
+    5,
+    10,
+    20
+  ],
+  "dense_candidates": 20,
+  "bm25_candidates": 20,
+  "rrf_k": 60,
+  "architecture_comparison": [
+    {
+      "method": "dense",
+      "k": 5,
+      "questions": 60,
+      "required_evidence_success_rate": 0.4333333333,
+      "mean_evidence_completeness": 0.4583333333,
+      "hit_at_5": 0.725,
+      "hit_at_5_applicable_questions": 40
+    },
+    {
+      "method": "bm25",
+      "k": 5,
+      "questions": 60,
+      "required_evidence_success_rate": 0.3833333333,
+      "mean_evidence_completeness": 0.4083333333,
+      "hit_at_5": 0.65,
+      "hit_at_5_applicable_questions": 40
+    },
+    {
+      "method": "hybrid_rrf",
+      "k": 5,
+      "questions": 60,
+      "required_evidence_success_rate": 0.4,
+      "mean_evidence_completeness": 0.4333333333,
+      "hit_at_5": 0.7,
+      "hit_at_5_applicable_questions": 40
+    },
+    {
+      "method": "full_architecture_v1",
+      "k": 5,
+      "questions": 60,
+      "required_evidence_success_rate": 0.7333333333,
+      "mean_evidence_completeness": 0.7583333333,
+      "hit_at_5": 0.6363636364,
+      "hit_at_5_applicable_questions": 22
+    }
+  ],
+  "depth_summary": [
+    {
+      "method": "dense",
+      "k": 1,
+      "questions": 60,
+      "required_evidence_success_rate": 0.15,
+      "mean_evidence_completeness": 0.2083333333,
+      "hit_at_k": 0.4,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "dense",
+      "k": 3,
+      "questions": 60,
+      "required_evidence_success_rate": 0.3333333333,
+      "mean_evidence_completeness": 0.3666666667,
+      "hit_at_k": 0.6,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "dense",
+      "k": 5,
+      "questions": 60,
+      "required_evidence_success_rate": 0.4333333333,
+      "mean_evidence_completeness": 0.4583333333,
+      "hit_at_k": 0.725,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "dense",
+      "k": 10,
+      "questions": 60,
+      "required_evidence_success_rate": 0.5,
+      "mean_evidence_completeness": 0.5166666667,
+      "hit_at_k": 0.8,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "dense",
+      "k": 20,
+      "questions": 60,
+      "required_evidence_success_rate": 0.5666666667,
+      "mean_evidence_completeness": 0.5833333333,
+      "hit_at_k": 0.9,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "bm25",
+      "k": 1,
+      "questions": 60,
+      "required_evidence_success_rate": 0.1166666667,
+      "mean_evidence_completeness": 0.1416666667,
+      "hit_at_k": 0.25,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "bm25",
+      "k": 3,
+      "questions": 60,
+      "required_evidence_success_rate": 0.3333333333,
+      "mean_evidence_completeness": 0.3583333333,
+      "hit_at_k": 0.575,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "bm25",
+      "k": 5,
+      "questions": 60,
+      "required_evidence_success_rate": 0.3833333333,
+      "mean_evidence_completeness": 0.4083333333,
+      "hit_at_k": 0.65,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "bm25",
+      "k": 10,
+      "questions": 60,
+      "required_evidence_success_rate": 0.4166666667,
+      "mean_evidence_completeness": 0.45,
+      "hit_at_k": 0.725,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "bm25",
+      "k": 20,
+      "questions": 60,
+      "required_evidence_success_rate": 0.4833333333,
+      "mean_evidence_completeness": 0.525,
+      "hit_at_k": 0.85,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "hybrid_rrf",
+      "k": 1,
+      "questions": 60,
+      "required_evidence_success_rate": 0.2166666667,
+      "mean_evidence_completeness": 0.2583333333,
+      "hit_at_k": 0.45,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "hybrid_rrf",
+      "k": 3,
+      "questions": 60,
+      "required_evidence_success_rate": 0.3666666667,
+      "mean_evidence_completeness": 0.3916666667,
+      "hit_at_k": 0.625,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "hybrid_rrf",
+      "k": 5,
+      "questions": 60,
+      "required_evidence_success_rate": 0.4,
+      "mean_evidence_completeness": 0.4333333333,
+      "hit_at_k": 0.7,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "hybrid_rrf",
+      "k": 10,
+      "questions": 60,
+      "required_evidence_success_rate": 0.45,
+      "mean_evidence_completeness": 0.4916666667,
+      "hit_at_k": 0.8,
+      "hit_at_k_applicable_questions": 40
+    },
+    {
+      "method": "hybrid_rrf",
+      "k": 20,
+      "questions": 60,
+      "required_evidence_success_rate": 0.55,
+      "mean_evidence_completeness": 0.5833333333,
+      "hit_at_k": 0.925,
+      "hit_at_k_applicable_questions": 40
+    }
+  ]
+}

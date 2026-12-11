@@ -1,0 +1,44 @@
+﻿# Python virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+*.key
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# Local caches and model files
+.cache/
+models/
+
+# Generated search indexes
+index/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+git_inventory.txt
+image.png

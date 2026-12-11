@@ -1,0 +1,33 @@
+﻿method,category,questions,required_evidence_success_rate,mean_evidence_completeness,hit_at_5
+dense,Eligibility,10,0.9,0.9,0.9
+bm25,Eligibility,10,0.7,0.7,0.7
+hybrid_rrf,Eligibility,10,0.7,0.75,0.8
+dense,Application,8,0.25,0.25,0.25
+bm25,Application,8,0.375,0.375,0.375
+hybrid_rrf,Application,8,0.25,0.25,0.25
+dense,Policy Scope / Exclusions,10,0.8,0.8,0.8
+bm25,Policy Scope / Exclusions,10,0.9,0.9,0.9
+hybrid_rrf,Policy Scope / Exclusions,10,0.9,0.9,0.9
+dense,Hospital Discounts,6,1.0,1.0,1.0
+bm25,Hospital Discounts,6,0.5,0.5,0.5
+hybrid_rrf,Hospital Discounts,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+dense,Provider Covered,6,0.0,0.0,
+bm25,Provider Covered,6,0.0,0.0,
+hybrid_rrf,Provider Covered,6,0.0,0.0,
+dense,Provider Not Covered,6,0.0,0.0,
+bm25,Provider Not Covered,6,0.0,0.0,
+hybrid_rrf,Provider Not Covered,6,0.0,0.0,
+dense,Provider Unverified / Ambiguous,8,0.0,0.0,
+bm25,Provider Unverified / Ambiguous,8,0.0,0.0,
+hybrid_rrf,Provider Unverified / Ambiguous,8,0.0,0.0,
+dense,Cross-source / Multi-evidence Reasoning,6,0.16666666666666666,0.4166666666666667,0.6666666666666666
+bm25,Cross-source / Multi-evidence Reasoning,6,0.16666666666666666,0.4166666666666667,0.6666666666666666
+hybrid_rrf,Cross-source / Multi-evidence Reasoning,6,0.16666666666666666,0.4166666666666667,0.6666666666666666
+full_architecture_v1,Eligibility,10,0.7,0.75,0.6
+full_architecture_v1,Application,8,0.25,0.25,0.4
+full_architecture_v1,Policy Scope / Exclusions,10,0.7,0.7,1.0
+full_architecture_v1,Hospital Discounts,6,0.8333333333333334,0.9166666666666666,0.8
+full_architecture_v1,Provider Covered,6,0.8333333333333334,0.8333333333333334,
+full_architecture_v1,Provider Not Covered,6,1.0,1.0,
+full_architecture_v1,Provider Unverified / Ambiguous,8,0.875,0.875,
+full_architecture_v1,Cross-source / Multi-evidence Reasoning,6,0.8333333333333334,0.9166666666666666,0.6666666666666666

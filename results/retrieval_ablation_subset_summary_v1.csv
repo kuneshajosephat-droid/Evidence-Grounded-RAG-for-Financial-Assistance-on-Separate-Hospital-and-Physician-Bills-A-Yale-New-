@@ -1,0 +1,9 @@
+﻿subset,method,questions,required_evidence_success_rate,mean_evidence_completeness
+Non-provider,bm25,37,0.6216216216216216,0.6216216216216216
+Non-provider,dense,37,0.7027027027027027,0.7162162162162162
+Non-provider,full_architecture_v1,37,0.6216216216216216,0.6621621621621622
+Non-provider,hybrid_rrf,37,0.6486486486486487,0.6756756756756757
+Provider-required,bm25,23,0.0,0.06521739130434782
+Provider-required,dense,23,0.0,0.043478260869565216
+Provider-required,full_architecture_v1,23,0.9130434782608695,0.9130434782608695
+Provider-required,hybrid_rrf,23,0.0,0.043478260869565216
