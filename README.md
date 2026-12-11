@@ -1,5 +1,6 @@
 # Evidence-Grounded RAG for Financial Assistance on Separate Hospital and Physician Bills
-Overview
+## Overview
+
 This repository contains the code, evaluation outputs, paper, and supporting materials for an NLP research project on retrieval-augmented generation (RAG) for hospital financial-assistance question answering.
 
 The project studies a setting in which questions may require different forms of evidence, including financial-assistance policy text, eligibility information, application requirements, hospital-specific discounts, provider-participation records, and evidence from multiple sources.
