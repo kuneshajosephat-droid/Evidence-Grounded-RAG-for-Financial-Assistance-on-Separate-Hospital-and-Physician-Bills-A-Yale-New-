@@ -1,4 +1,4 @@
-Evidence-Grounded RAG for Financial Assistance on Separate Hospital and Physician Bills
+# Evidence-Grounded RAG for Financial Assistance on Separate Hospital and Physician Bills
 Overview
 This repository contains the code, evaluation outputs, paper, and supporting materials for an NLP research project on retrieval-augmented generation (RAG) for hospital financial-assistance question answering.
 
@@ -95,11 +95,12 @@ Documentation
 Detailed usage instructions are provided in:
 
 USER_MANUAL.md
-Author
 
-Josephat Kunesha
-University of New Haven
 
-Intended Use
+# Intended Use
 
 This repository is provided for research and educational use. The system should not be used to determine an individual's eligibility for financial assistance or to make healthcare, legal, or financial decisions without verification against current official sources.
+
+# Author
+Josephat Kunesha
+University of New Haven
