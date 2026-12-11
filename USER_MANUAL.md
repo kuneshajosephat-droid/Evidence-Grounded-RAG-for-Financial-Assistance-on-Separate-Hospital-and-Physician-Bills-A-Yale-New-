@@ -1,4 +1,4 @@
-User Manual
+# User Manual
 Evidence-Grounded RAG for Financial Assistance on Separate Hospital and Physician Bills
 This manual describes how to set up, run, and reproduce the main components of the project. The repository is intended for students and researchers interested in retrieval-augmented generation, evidence-aware retrieval, and healthcare financial-assistance question answering.
 

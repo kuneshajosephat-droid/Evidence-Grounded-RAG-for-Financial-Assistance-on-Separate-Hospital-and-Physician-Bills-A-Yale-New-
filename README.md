@@ -1,5 +1,6 @@
-Evidence-Grounded RAG for Financial Assistance on Separate Hospital and Physician Bills
-Overview
+# Evidence-Grounded RAG for Financial Assistance on Separate Hospital and Physician Bills
+## Overview
+
 This repository contains the code, evaluation outputs, paper, and supporting materials for an NLP research project on retrieval-augmented generation (RAG) for hospital financial-assistance question answering.
 
 The project studies a setting in which questions may require different forms of evidence, including financial-assistance policy text, eligibility information, application requirements, hospital-specific discounts, provider-participation records, and evidence from multiple sources.
@@ -33,7 +34,7 @@ The largest retrieval gains occurred on provider-required and cross-source quest
 
 Phi-3 Mini had the highest descriptive correctness, grounding, and completeness scores, while Llama 3.2 had the highest correct-abstention rate. After Holm correction, the pairwise model comparisons did not establish overall statistical superiority of one generator.
 
-Repository Contents
+# Repository Contents
 src/          Core RAG, retrieval, evaluation, statistical-analysis,
               figure-generation, and supplementary-material scripts.
 
@@ -53,7 +54,7 @@ USER_MANUAL.md
               reproduction instructions.
 
 
-              Quick Start
+# Quick Start
 1. Create a Python environment
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -95,11 +96,12 @@ Documentation
 Detailed usage instructions are provided in:
 
 USER_MANUAL.md
-Author
 
-Josephat Kunesha
-University of New Haven
 
-Intended Use
+# Intended Use
 
 This repository is provided for research and educational use. The system should not be used to determine an individual's eligibility for financial assistance or to make healthcare, legal, or financial decisions without verification against current official sources.
+
+# Author
+Josephat Kunesha
+University of New Haven
